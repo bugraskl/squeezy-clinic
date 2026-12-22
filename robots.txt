@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://squeezyclinic.bugra.work/sitemap.xml
